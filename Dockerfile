@@ -1,4 +1,4 @@
-FROM node:16
+FROM node:22.24.0-alpine3.25
 
 # Create app directory
 WORKDIR /usr/src/app
